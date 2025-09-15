@@ -1,11 +1,12 @@
 
 /*
  * Program: Guess the Number Game
+ *
  * Description:
  *   This program generates a random number between 1 and 100.
  *   The user tries to guess the number, and the program gives hints:
  *   "Too high" or "Too low". The game continues until the user
- *   guesses the correct number. The total number of attempts is displayed.
+ *   guesses the correct number.
  *
  * Author: Kajetan Żelech-Alatarvas
  * Date: 15/09/2025
@@ -22,8 +23,8 @@ int main()
 
    srand(time(NULL)); // initialize the random number generator with the current time as the seed
 
-int random = rand() % 100; //Random number between 0 and 100
-int guess;             // Initial Value of Guess
+int random = rand() % 100+1; //Random number between 0 and 100 (100 gives 0-99)
+int guess = -1;             // Initial Value of Guess
 
   while (guess != random){          // Creating while condition
 
